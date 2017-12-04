@@ -1,4 +1,10 @@
-欢迎来到owaraipedia!
+欢迎来到owaraipedia|笑神百科!
+
+***
+
+为了更好的阅读体验，请访问[这个地址](https://owaraipedia.netlify.com/)
+
+
 
 本wiki的主题为日本搞笑艺人的科普~~安利~~, 主要内容覆盖：
 
