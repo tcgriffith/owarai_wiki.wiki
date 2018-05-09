@@ -5,7 +5,7 @@ weight = 1
 alwaysopen = true
 +++
 
-**Tutorial**是[德井义实和](德井义实 "wikilink")[福田充德所组成的日本](福田充德 "wikilink")[搞笑艺人团体](搞笑艺人 "wikilink")。在1998年3月结成、隶属于日本[吉本兴业](吉本兴业 "wikilink")。为2006年日本[M-1大赛的优胜者](M1大赛 "wikilink")。
+**Tutorial**是[德井义实](德井义实 "wikilink")[福田充德](福田充德 "wikilink")所组成的日本[搞笑艺人团体](搞笑艺人 "wikilink")。在1998年3月结成、隶属于日本[吉本兴业](吉本兴业 "wikilink")。为2006年日本[M-1大赛的优胜者](M1大赛 "wikilink")。
 
 成员
 ----
