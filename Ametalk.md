@@ -26,7 +26,7 @@ alwaysopen = true
 
 -   [有吉弘行](有吉弘行 "wikilink")
 -   [猥琐冈田](猥琐冈田 "wikilink")
--   [江头2:50](江头2:50 "wikilink")
+-   [江头2:50](江头250 "wikilink")
 -   [UNJASH](UNJASH "wikilink")（アンジャッシュ）（[儿嶋一哉](儿嶋一哉 "wikilink")、[渡部建](渡部建 "wikilink")）
 -   [小木矢作](小木矢作 "wikilink")（おぎやはぎ）（[小木博明](小木博明 "wikilink")、[矢作兼](矢作兼 "wikilink")）
 -   [奥黛丽](奥黛丽 "wikilink")（オードリー）（[若林正恭](若林正恭 "wikilink")、[春日俊彰](春日俊彰 "wikilink")）
