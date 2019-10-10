@@ -44,7 +44,7 @@ MANZAI](THE_MANZAI "wikilink")』等冠军或决赛圈成员。很多当前很�
 
 五十音順，括号内为出场回数，★为 Engei tryout出场
 
--   [Akira100%](Akira100% "wikilink") (8)
+-   [Akira100%](Akira100 "wikilink") (8)
 -   [暴走君](暴走君 "wikilink") (5★)
 -   [Ungirls](Ungirls "wikilink") (5)(7)(8)(9)
 -   [Unjash](Unjash "wikilink") (3)(4)(6)(8)
