@@ -21,3 +21,5 @@ MANZAI 2013进入三甲之列](THE_MANZAI "wikilink")，但没有获胜。
 
 -   **石田明**（1980年2月20日－），出身自[大坂府](大坂府 "wikilink")[大坂市](大坂市 "wikilink")。担任[装傻](装傻 "wikilink")，站在左边。
 -   **井上裕介**（1980年3月1日－），出身自大坂府大坂市。担任[吐槽](吐槽 "wikilink")，站在右边。曾短暂担任日本乐团[flumpool的结他手](flumpool "wikilink")[坂井一生的替补](坂井一生 "wikilink")。
+
+<!--more-->

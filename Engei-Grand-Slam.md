@@ -14,3 +14,5 @@ alwaysopen = true
 
 第1回召集了『[M-1大赛](M1大赛 "wikilink")』『[R-1大赛](R1大赛 "wikilink")』『[短剧之王](短剧之王 "wikilink")』『[THE
 MANZAI](THE_MANZAI "wikilink")』等冠军或决赛圈成员。很多当前很少表演段子的中坚艺人也献上了珍贵的表演片段。
+
+<!--more-->
