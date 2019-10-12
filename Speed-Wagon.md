@@ -8,9 +8,9 @@ alwaysopen = true
 
 \`\`\` 施工中 \`\`\`
 
-<img src='http://com.horipro.co.jp/cakes/images/Talentprofimg/speed_wagon.jpg'>
+![](https://i.imgur.com/PczBYJw.jpg)
 
-(图片来源： <http://com.horipro.co.jp>)
+(图片来源： <com.horipro.co.jp>)
 
 **Speed Wagon**（スピードワゴン）是日本的搞笑艺人二人组合。所属事务所为[HoriPro](HoriPro "wikilink")（ホリプロコム）。简称有“SPW”，“スピワ”（Supiwa），“スピワゴ”（Supi
 Wago），“ワゴン”（Wagon）。
